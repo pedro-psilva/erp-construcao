@@ -1,0 +1,20 @@
+# Dependências principais do Sistema ERP
+customtkinter==5.2.0
+openpyxl==3.1.2
+reportlab==4.0.4
+
+# Segurança e criptografia
+bcrypt==4.0.1
+cryptography==41.0.4
+
+# Desenvolvimento e testes
+pytest==7.4.0
+pytest-cov==4.1.0
+black==23.7.0
+flake8==6.0.0
+
+# Monitoramento e performance (opcional)
+psutil==5.9.5
+
+# Utilitários
+python-dateutil==2.8.2
